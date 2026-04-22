@@ -48,7 +48,7 @@ async function start() {
 
   await dataSource.init(usingMongo);
 
-  app.listen(PORT, () => {
+  app.listen(PORT, '0.0.0.0', () => {
     console.log(`Server listening on port http://localhost:${PORT} — hostname: ${os.hostname()}`);
     console.log(`Data source in use: ${dataSource.isMongo ? 'mongodb' : 'in-memory'}`);
   });
